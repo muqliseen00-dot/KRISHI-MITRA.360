@@ -1,0 +1,7 @@
+# Copy these variable names into Render Environment settings.
+# Do not commit real secrets here.
+SECRET_KEY=replace_with_a_long_random_secret
+FLASK_ENV=production
+FLASK_DEBUG=0
+DATABASE_URL=sqlite:///krishi_mitra.db
+GOOGLE_MAPS_API_KEY=YOUR_GOOGLE_MAPS_API_KEY
